@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "outreachos": { "type": "stdio", "command": "node", "args": ["mcp-server/server.mjs"] }
+  }
+}
